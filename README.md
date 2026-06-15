@@ -45,8 +45,24 @@ Tracks:
 ## Project Structure
 
 ```text
-src/
-└── tic-tac-toe.c
+tic-tac-toe-c/
+│
+├── docs/
+│   ├── images/
+│   │   ├── gameplay.png
+│   │   ├── menu.png
+│   │   └── multiplayer.png
+│   │
+│   ├── ai-strategy.md
+│   └── game-flow.md
+│
+├── src/
+│   └── tic-tac-toe.c
+│
+├── CHANGELOG.md
+├── Contributing.md
+├── LICENSE.txt
+└── README.md
 ```
 
 ---
