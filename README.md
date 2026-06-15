@@ -166,8 +166,7 @@ Places your symbol at Row 1 Column 3.
 
 ## Author
 
-Developed by YOUR_NAME
-
+Developed by Kaushal Pandey
 ---
 
 ## License
